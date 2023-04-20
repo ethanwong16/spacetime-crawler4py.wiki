@@ -20,7 +20,26 @@ Welcome to the 🕷️ men 121 crawler wiki!
 3. Follow the scraper requirements
 * [ ] implement check to see if a web page is_valid (included in above domains)
 * [ ] defragment returned URLs
+* [ ] transform relative URLs to absolute URLs
+
+4. Follow the crawler requirements
+* [ ] only crawl pages with high textual information content
+* [ ] detect + avoid infinite traps
+* [ ] detect + avoid similar sets of pages with no information
+* [ ] detect redirects, index redirected content
+* [ ] detect + avoid dead URLs (200 status but too much content)
+* [ ] detect + avoid crawling very large files with low information value
+
+5. Development requirements
+* [ ] add comments throughout code
+
+6. Extra Credit
+* [ ] utilize GitHub (+1)
+* [ ] checks + robots / sitemap file usage (+1)
+* [ ] webpage similarity detection (exact / near) (+2)
+* [ ] crawler multithreading (+5)
 
 ### Hints / Tips
 * use external libraries to parse HTML responses (BeautifulSoup, lxml)
 * (optional) save URL / webpage to local disk in scraper
+* for crawler requirements, first monitor where it is going and then adjust behavior
