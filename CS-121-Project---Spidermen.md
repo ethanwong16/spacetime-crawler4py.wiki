@@ -18,7 +18,7 @@ Welcome to the 🕷️ men 121 crawler wiki!
 * [X] list of URLs scraped (to add to frontier)
 
 3. Follow the scraper requirements
-* [ ] implement check to see if a web page is_valid (included in above domains)
+* [X] implement check to see if a web page is_valid (included in above domains)
 * [X] defragment returned URLs
 * [X] transform relative URLs to absolute URLs
 
