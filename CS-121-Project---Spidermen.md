@@ -27,7 +27,7 @@ Welcome to the 🕷️ men 121 crawler wiki!
 * [ ] detect + avoid infinite traps
 * [ ] detect + avoid similar sets of pages with no information
 * [ ] detect redirects, index redirected content
-* [ ] detect + avoid dead URLs (200 status but too much content)
+* [ ] detect + avoid dead URLs (200 status but no content)
 * [ ] detect + avoid crawling very large files with low information value
 
 5. Development requirements
