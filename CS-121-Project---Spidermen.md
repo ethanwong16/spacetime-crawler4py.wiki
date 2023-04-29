@@ -25,11 +25,11 @@ Welcome to the 🕷️ men 121 crawler wiki!
 
 4. Follow the crawler requirements
 * [X] only crawl pages with high textual information content
-* [ ] detect + avoid infinite traps
+* [X] detect + avoid infinite traps
 * [ ] detect + avoid similar sets of pages with no information
 * [ ] detect redirects, index redirected content
 * [X] detect + avoid dead URLs (200 status but no content)
-* [ ] detect + avoid crawling very large files with low information value
+* [X] detect + avoid crawling very large files with low information value
 
 5. Development requirements
 * [X] add comments throughout code
